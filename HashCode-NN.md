@@ -85,7 +85,7 @@ HashCode-NN provides a set of convenient methods to output its internal basic va
 - `GetBinString(bool complementZero)` - Output the binary value and complete `0`
 - `GetBase64String()` - Output Base64 string
 - `GetByteArray()` - Output `byte[]` value
-- `GetBitArray() - Output `BitArray` value
+- `GetBitArray()` - Output `BitArray` value
 
 ## Backward conversion
 
