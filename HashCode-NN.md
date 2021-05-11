@@ -103,4 +103,4 @@ HashCode-NN allows backward conversion, for example, `HashCode128` can be conver
 ---
 
 - Kanban: https://trello.com/c/YzXQ9yyx
-- Chinese Version: https://gitee.com/cosmos-loops/cosmos-standard/wikis/HashCode-NN
+- Chinese Version: [https://gitee.com/cosmos-loops/cosmos-standard/wikis/HashCode-NN](https://gitee.com/cosmos-loops/cosmos-standard/wikis/HashCode-NN?sort_id=4001071)
