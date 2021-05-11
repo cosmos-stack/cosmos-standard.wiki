@@ -93,7 +93,7 @@ HashCode-NN allows backward conversion, for example, `HashCode128` can be conver
 
 | HashCode Impls | Target Impls | Count of target impls |
 |---------------|:----------:|:---------------:|
-| HashCode32    | 无       | 0             |
+| HashCode32    | *None*       | 0             |
 | hashCode64    | HashCode32 | 2           |
 | hashCode128   | HashCode64 | 2           |
 | hashCode256   | HashCode64<br />HashCode128 | 4<br />2|
