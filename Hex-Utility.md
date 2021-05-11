@@ -21,4 +21,4 @@ Console.Writeline(Hex.ToString(bytes));
 ---
 
 - Kanban: https://trello.com/c/RaKQFBg1
-- Chinese Version: https://gitee.com/cosmos-loops/cosmos-standard/wikis/Hex%20%E5%B7%A5%E5%85%B7?sort_id=4000893
+- Chinese Version: [https://gitee.com/cosmos-loops/cosmos-standard/wikis/Hex%20%E5%B7%A5%E5%85%B7](https://gitee.com/cosmos-loops/cosmos-standard/wikis/Hex%20%E5%B7%A5%E5%85%B7?sort_id=4000893)
